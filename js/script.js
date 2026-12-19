@@ -29,3 +29,27 @@ function displayGreeting() {
 }
 
 displayGreeting();
+const slides = document.querySelectorAll("#roboticsGallery img");
+let currentSlide = 0;
+
+function showSlide(index) {
+    slides.forEach(function(image, position) {
+        image.style.display =
+            position === index ? "block" : "none";
+    });
+}
+
+document.getElementById("nextSlide")
+    .addEventListener("click", function() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    });
+
+document.getElementById("prevSlide")
+    .addEventListener("click", function() {
+        currentSlide =
+            (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(currentSlide);
+    });
+
+showSlide(currentSlide);

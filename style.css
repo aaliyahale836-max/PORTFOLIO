@@ -334,3 +334,34 @@ body.dark-mode {
     text-align: center;
     margin: 15px 0;
 }
+#roboticsGallery {
+    display: flex;
+    justify-content: center;
+}
+
+#roboticsGallery img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.slideshow-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.slideshow-controls button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.slideshow-controls button:hover {
+    background-color: #555;
+}
