@@ -1,68 +1,51 @@
+# Aaliyah Alexander – Personal Portfolio
 
-# Aaliyah's Personal Website
+## About My Website
 
-## About
-This is my personal website created to introduce myself,
-my interests, hobbies and activities.
+This is my responsive personal portfolio website. It showcases my interests, skills, activities and involvement in Robotics Club. The website was enhanced using JavaScript to make it more interactive and user-friendly.
 
-## Redesign Improvements
-- Improved website appearance.
-- Added semantic HTML elements.
-- Created a responsive layout.
-- Added local and externally hosted images.
-- Included a Robotics Club gallery and video.
-- Added an activities and skills table.
+## JavaScript Enhancements
+
+1. **Dark/Light Mode:** Allows visitors to switch between dark and light themes.
+2. **Dynamic Welcome Message:** Displays a greeting based on the visitor's current time.
+3. **Image Slideshow:** Allows visitors to view Robotics Club pictures using Previous and Next buttons.
+4. **Search and Filter:** Allows visitors to search for specific activities and skills in the table.
+5. **Back-to-Top Button:** Allows visitors to quickly return to the top of the website.
 
 ## Technologies Used
+
 - HTML5
 - CSS3
-- Git
+- JavaScript
 - GitHub
+- Visual Studio Code
 
-## Directory Structure
+## Project Structure
 
-personal-website/
-- index.html
-- style.css
-- images/
-- README.md
-- screenshots/
+- index.html – Website structure and content.
+- style.css – Website styling and responsive layout.
+- js/script.js – JavaScript functions and event handling.
+- images/ – Website images and media.
+- README.md – Project documentation.
 
-## How to View the Website
+## How to Run the Website
 
-1. Download or clone the repository.
-2. Open the project folder.
-3. Open index.html in a web browser.
+Clone the repository, open the project folder and open index.html in a web browser.
 
-## Responsive Design
+## GitHub Repository
 
-CSS media queries were used to make the website
-adapt to desktop, tablet and mobile screen sizes.
+https://github.com/aaliyahale836-max/PORTFOLIO
 
-## Image Credits
+## GitHub Pages
 
-Personal photographs belong to me.
-Externally hosted images are credited to their
-respective sources.
+https://aaliyahale836-max.github.io/PORTFOLIO/
 
 ## Reflection
 
-During this assignment, I improved my personal
-website using HTML and CSS. I learned how to use
-semantic HTML elements to organise my content and
-CSS media queries to make my website responsive.
+During this assignment, I enhanced my personal website by adding five different JavaScript features. These included dark and light mode, a time-based welcome message, an image slideshow, a search filter and a back-to-top button. I wanted the features to be useful to visitors while maintaining the original design of my website.
 
-One challenge I experienced was ensuring that
-the website displayed correctly on different
-screen sizes. I also learned how to organise
-files and use local and externally hosted images.
+One of the challenges I encountered was getting the dark mode to work properly with the existing colours. Some sections needed additional CSS adjustments to make the text readable. I also had to pay attention to where I placed the JavaScript and HTML code so that the features could work correctly.
 
-Working with GitHub helped me understand how
-branches, commits and Pull Requests are used
-to manage changes in a project. I learned the
-importance of saving work regularly and using
-meaningful commit messages.
+This assignment helped me understand how JavaScript interacts with HTML through DOM manipulation. I learned how event listeners respond to actions such as clicking buttons, typing into a search box and scrolling through a webpage.
 
-Overall, this assignment helped me improve
-my web development skills and understand
-how to manage a website project professionally.
+I also gained more experience using GitHub branches and making separate commits for each feature. Using a separate branch allowed me to make changes without immediately affecting the main website. Overall, this assignment improved my understanding of JavaScript, website interactivity and version control.

@@ -289,5 +289,111 @@ th {
     color: white;
 }
 
-t
-```
+
+#themeToggle {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode section,
+.dark-mode header,
+.dark-mode footer,
+.dark-mode nav,
+.dark-mode table,
+.dark-mode th,
+.dark-mode td {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.dark-mode a {
+    color: #b8c7ff;
+}
+.dark-mode .card,
+.dark-mode .activity-card,
+.dark-mode .skill-card {
+    background-color: #292929;
+    color: #ffffff;
+}
+#welcomeMessage {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0;
+}
+#roboticsGallery {
+    display: flex;
+    justify-content: center;
+}
+
+#roboticsGallery img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+#tableSearch {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.dark-mode #tableSearch {
+    background-color: #333;
+    color: white;
+}
+.slideshow-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.slideshow-controls button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.slideshow-controls button:hover {
+    background-color: #555;
+}
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #333;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#backToTop:hover {
+    background-color: #555;
+}
