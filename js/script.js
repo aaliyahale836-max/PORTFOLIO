@@ -71,3 +71,23 @@ function filterTable() {
 
 document.getElementById("tableSearch")
     .addEventListener("input", filterTable);
+const backToTop = document.getElementById("backToTop");
+
+function checkScroll() {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+}
+
+window.addEventListener("scroll", checkScroll);
+
+backToTop.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+checkScroll();
