@@ -328,3 +328,9 @@ body.dark-mode {
     background-color: #292929;
     color: #ffffff;
 }
+#welcomeMessage {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0;
+}
