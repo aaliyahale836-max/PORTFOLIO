@@ -289,5 +289,42 @@ th {
     color: white;
 }
 
-t
-```
+
+#themeToggle {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode section,
+.dark-mode header,
+.dark-mode footer,
+.dark-mode nav,
+.dark-mode table,
+.dark-mode th,
+.dark-mode td {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.dark-mode a {
+    color: #b8c7ff;
+}
+.dark-mode .card,
+.dark-mode .activity-card,
+.dark-mode .skill-card {
+    background-color: #292929;
+    color: #ffffff;
+}
