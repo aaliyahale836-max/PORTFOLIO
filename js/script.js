@@ -53,3 +53,21 @@ document.getElementById("prevSlide")
     });
 
 showSlide(currentSlide);
+function filterTable() {
+    const search = document.getElementById("tableSearch")
+        .value.toLowerCase();
+
+    const rows = document.querySelectorAll("table tr");
+
+    rows.forEach(function(row) {
+        if (row.querySelector("td")) {
+            const text = row.textContent.toLowerCase();
+
+            row.style.display =
+                text.includes(search) ? "" : "none";
+        }
+    });
+}
+
+document.getElementById("tableSearch")
+    .addEventListener("input", filterTable);
